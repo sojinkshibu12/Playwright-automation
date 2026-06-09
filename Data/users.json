@@ -1,0 +1,19 @@
+{
+  "username": "standard_user",
+  "password": "secret_sauce",
+  "invalidPassword": "wrong_password",
+  "expectedUrl": "inventory.html",
+
+  "checkoutUser": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "postalCode": "12345"
+  },
+
+  "messages": {
+    "orderSuccess": "Thank you for your order!",
+    "checkoutValidation": "First Name is required",
+    "invalidLogin": "Username and password do not match any user in this service",
+    "emptyUsername": "Username is required"
+  }
+}
